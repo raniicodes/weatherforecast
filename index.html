@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-container">
+        <header class="header">
+            <div class="search-wrapper">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="Search city (e.g. Lahore)..." 
+                    autocomplete="off"
+                    aria-label="Search for a city"
+                >
+                <div id="suggestions" class="suggestions-list" role="listbox"></div>
+            </div>
+        </header>
+        
+        <section class="weather-card" aria-labelledby="city-name">
+            <h2 id="city-name">--</h2>
+            
+            <div class="temp-container">
+                <h1 id="temp">--</h1>
+                <span id="weather-symbol" class="weather-icon" role="img" aria-label="Current weather condition"></span>
+            </div>
+            
+            <p id="description">--</p>
+            
+            <div class="stats-grid">
+                <div class="stat">
+                    <span class="label">Sunrise</span>
+                    <span id="sunrise">--:--</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Sunset</span>
+                    <span id="sunset">--:--</span>
+                </div>
+                <div class="stat">
+                    <span class="label">UV Index</span>
+                    <span id="uv-index">--</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Feels Like</span>
+                    <span id="feels-like">--</span>
+                </div>
+            </div>
+
+            <div class="toggle-container">
+                <button id="unit-toggle" class="unit-btn" aria-label="Switch temperature unit to Fahrenheit">°F</button>
+            </div>
+
+            <hr>
+            
+            <div class="forecast-container" id="hourly-forecast"></div>
+        </section>
+
+        <footer class="copyright">
+            &copy; raniidesigns | raniicodes
+        </footer>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
